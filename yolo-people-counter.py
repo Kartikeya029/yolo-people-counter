@@ -79,7 +79,7 @@ while True:
                     (0, 255, 0),
                     2)
         
-        cv2.imshow("people counter:", annotated_frame)
+    cv2.imshow("people counter:", annotated_frame)
 
     if cv2.waitKey(1) & 0xff == ord("q"):
         break
